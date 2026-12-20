@@ -1,0 +1,8 @@
+streamlit
+pandas
+numpy
+scikit-learn==1.6.1
+matplotlib
+joblib
+qiskit==2.6.3
+pylatexenc
